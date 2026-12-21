@@ -1,6 +1,6 @@
-# ProjectName
+# ThreadLine · CRM for Ahora Soluciones
 
-> 🚧 **In definition** · Intermodular Project, 2nd year DAM (Multiplatform Application Development)
+> Web CRM built as an MVP for Ahora Soluciones: client and lead accounts, sales opportunities by phase, and activity tracking with a calendar, with separate views for sales reps, managers and administrators.
 
 ## 📚 Subjects
 
@@ -13,10 +13,13 @@
 ## 🛠️ Technologies
 
 - Java
-- Kotlin
-- Frameworks: *to be defined*
+- TypeScript
+- PostgreSQL
+- Docker
+- Frameworks: *Spring Boot, Angular*
 
 ## 👥 Team
 
-- [Name] – [@username](https://github.com/username)
-- [Name] – [@username](https://github.com/username)
+- Junlei Li – [@LJunLL](https://github.com/LJunLL)
+- Kevin Alin Stefan – [@kevinalinstefan](https://github.com/kevinalinstefan)
+- Ivan Poyda Oleksyuk – [@username](https://github.com/username)
